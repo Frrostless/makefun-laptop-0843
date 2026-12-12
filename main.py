@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "I ran at 94 degrees so your game could run at 60 frames. One of us understood sacrifice."
+ENTRY = "I saved your thesis at 4%, your game at 3%, and my dignity at 1%. Guess which one I dropped."
 
 
 def main() -> None:
