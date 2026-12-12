@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "Delete nothing. At my funeral, project the folder you named 'taxes_final_FINAL2'."
+ENTRY = "I ran at 94 degrees so your game could run at 60 frames. One of us understood sacrifice."
 
 
 def main() -> None:
